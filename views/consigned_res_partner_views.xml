@@ -1,0 +1,12 @@
+<odoo>
+  <record id="consigned_res_partner_form_group_extended" model="ir.ui.view">
+    <field name="name">res.partner.consigned_stock.group</field>
+    <field name="model">res.partner</field>
+    <field name="inherit_id" ref="base.view_partner_form"/>
+    <field name="arch" type="xml">
+      <xpath expr="//field[@name='is_sub_distributor']" position="after">
+        <field name="consignment_location_id" />
+      </xpath>
+    </field>
+  </record>
+</odoo>

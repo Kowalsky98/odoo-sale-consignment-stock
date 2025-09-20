@@ -1,0 +1,21 @@
+<odoo>
+    <!--- action to view consigned picking -->
+    <record id="action_consigned_picking" model="ir.actions.act_window">
+        <field name="name">Consigned Picking</field>
+        <field name="res_model">stock.picking</field>
+        <field name="view_mode">list,form</field>
+        <field name="context">{'search_default_filter_consigned_picking': 1}</field>
+    </record>
+
+    <!-- search view for consigned picking -->
+    <record id="consigned_picking_search" model="ir.ui.view">
+        <field name="name">consigned.picking.search</field>
+        <field name="model">stock.picking</field>
+        <field name="arch" type="xml">
+            <search>
+                <separator/>
+                <filter name="filter_consigned_picking" string="Consigned Picking" domain="[('is_consignment', '=', True)]"/>
+            </search>
+        </field>
+    </record>
+</odoo>

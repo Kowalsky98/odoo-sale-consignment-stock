@@ -1,0 +1,44 @@
+<odoo>
+    <record id="view_consigned_order_form_stock_inherit" model="ir.ui.view">
+        <field name="name">consigned.order.form.stock.inherit</field>
+        <field name="model">consigned.order</field>
+        <field name="inherit_id" ref="sale_consignment_gn.view_consigned_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='settlement_date']" position="after">
+                <field name="warehouse_id"/>
+            </xpath>
+            <data>
+                <div name="button_box" class="oe_button_box" position="inside">
+                    <button class="oe_stat_button" type="object" name="action_view_pickings" icon="fa-truck" groups="stock.group_stock_user">
+                        <field string="Pickings" name="picking_count" widget="statinfo"/>
+                    </button>
+                </div>
+            </data>
+        </field>
+    </record>
+
+    <!-- Template for partial delivery exceptions -->
+    <template id="exception_on_picking" name="Partial Delivery Exception">
+        <div>
+            <p>The following consignment order has been partially delivered:</p>
+            <ul>
+                <li t-foreach="origin_picking" t-as="picking">
+                    <strong t-field="picking.name"/>
+:                    <span t-field="picking.partner_id.name"/>
+                </li>
+            </ul>
+            <p>Delivered quantities:</p>
+            <ul>
+                <li t-foreach="moves_information" t-as="move_info">
+                    <t t-set="consignment_line" t-value="move_info[0]"/>
+                    <t t-set="quantities" t-value="move_info[1]"/>
+                    <strong t-field="consignment_line.product_id.name"/>
+: 
+                    <span t-esc="quantities[0]"/>
+ /                    <span t-esc="quantities[1]"/>
+ delivered
+                </li>
+            </ul>
+        </div>
+    </template>
+</odoo>

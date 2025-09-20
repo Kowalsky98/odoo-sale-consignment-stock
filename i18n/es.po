@@ -1,0 +1,389 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* sale_consignment_gn_stock
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-06-20 12:47+0000\n"
+"PO-Revision-Date: 2025-06-20 12:47+0000\n"
+"Last-Translator: \n"
+"Language-Team: Spanish\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: sale_consignment_gn_stock
+#. odoo-python
+#: code:addons/sale_consignment_gn_stock/models/res_partner.py:0
+msgid "%s - Consignment Stock"
+msgstr "%s - Stock de Consignación"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_res_config_settings__consigned_auto_confirm_client_picking
+msgid "Auto Confirm Client Picking"
+msgstr "Confirmar automáticamente el picking del cliente"
+
+#. module: sale_consignment_gn_stock
+#. odoo-python
+#: code:addons/sale_consignment_gn_stock/models/res_partner.py:0
+msgid ""
+"Cannot archive consignment location '%s' because it has active child "
+"locations."
+msgstr "No se puede archivar la ubicación de consignación '%s' porque tiene ubicaciones hijas activas."
+
+#. module: sale_consignment_gn_stock
+#. odoo-python
+#: code:addons/sale_consignment_gn_stock/models/res_partner.py:0
+msgid ""
+"Cannot disable consignment for partner '%s' or archive their consignment "
+"location '%s' because it still contains stock."
+msgstr "No se puede desactivar la consignación para el partner '%s' o archivar su ubicación de consignación '%s' porque todavía contiene stock."
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,help:sale_consignment_gn_stock.field_stock_location__is_consignment_location
+msgid ""
+"Check this box if this location is used for a specific partner's consigned "
+"stock (internal type)."
+msgstr "Marque esta casilla si esta ubicación se utiliza para el stock en consignación de un partner específico (tipo interno)."
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,help:sale_consignment_gn_stock.field_stock_warehouse__is_consigned_warehouse
+msgid ""
+"Check this box if this warehouse is dedicated to managing consigned stock."
+msgstr "Marque esta casilla si este almacén está dedicado a gestionar stock en consignación."
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model,name:sale_consignment_gn_stock.model_res_company
+msgid "Companies"
+msgstr "Compañías"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model,name:sale_consignment_gn_stock.model_res_config_settings
+msgid "Config Settings"
+msgstr "Ajustes de configuración"
+
+#. module: sale_consignment_gn_stock
+#: model_terms:ir.ui.view,arch_db:sale_consignment_gn_stock.view_consigned_stock_locations
+#: model_terms:ir.ui.view,arch_db:sale_consignment_gn_stock.view_warehouse_inherited_consigned
+msgid "Consigned"
+msgstr "En consignación"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model,name:sale_consignment_gn_stock.model_consigned_order
+msgid "Consigned Order"
+msgstr "Orden de consignación"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model,name:sale_consignment_gn_stock.model_consigned_order_line
+msgid "Consigned Order Line"
+msgstr "Línea de orden de consignación"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.actions.act_window,name:sale_consignment_gn_stock.action_consigned_picking
+#: model_terms:ir.ui.view,arch_db:sale_consignment_gn_stock.consigned_picking_search
+msgid "Consigned Picking"
+msgstr "Picking de consignación"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.ui.menu,name:sale_consignment_gn_stock.sale_consignment_gn_stock_menu_consignment_delivery
+msgid "Consignment Delivery"
+msgstr "Entrega de consignación"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_stock_move__consignment_line_id
+msgid "Consignment Line"
+msgstr "Línea de consignación"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_res_partner__consignment_location_id
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_res_users__consignment_location_id
+msgid "Consignment Location"
+msgstr "Ubicación de consignación"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_res_partner__consignment_location_for_company_ids
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_res_users__consignment_location_for_company_ids
+msgid "Consignment Location for Company"
+msgstr "Ubicación de consignación por compañía"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_procurement_group__consignment_id
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_stock_picking__consignment_id
+msgid "Consignment Order"
+msgstr "Orden de consignación"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_stock_location__consignment_partner_id
+msgid "Consignment Partner"
+msgstr "Partner de consignación"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model,name:sale_consignment_gn_stock.model_res_partner_config_consignment
+msgid "Consignment Partner Configuration"
+msgstr "Configuración de partner de consignación"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_res_company__consignment_warehouse_id
+msgid "Consignment Warehouse"
+msgstr "Almacén de consignación"
+
+#. module: sale_consignment_gn_stock
+#. odoo-python
+#: code:addons/sale_consignment_gn_stock/models/stock_location.py:0
+msgid "Consignment location must have a consignment partner."
+msgstr "La ubicación de consignación debe tener un partner de consignación."
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model,name:sale_consignment_gn_stock.model_res_partner
+msgid "Contact"
+msgstr "Contacto"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_res_config_settings__consignment_warehouse_id
+msgid "Default Consignment Warehouse (Stock)"
+msgstr "Almacén de consignación por defecto (Stock)"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_consigned_order_line__qty_delivered
+msgid "Delivered Quantity"
+msgstr "Cantidad entregada"
+
+#. module: sale_consignment_gn_stock
+#: model_terms:ir.ui.view,arch_db:sale_consignment_gn_stock.exception_on_picking
+msgid "Delivered quantities:"
+msgstr "Cantidades entregadas:"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,help:sale_consignment_gn_stock.field_res_config_settings__consigned_auto_confirm_client_picking
+#: model_terms:ir.ui.view,arch_db:sale_consignment_gn_stock.res_config_settings_view_form_inherit_sale_consignment_stock
+msgid ""
+"If enabled, the client picking will be automatically confirmed when the "
+"consignment is confirmed."
+msgstr "Si está activado, el picking del cliente se confirmará automáticamente cuando se confirme la consignación."
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model,name:sale_consignment_gn_stock.model_stock_location
+msgid "Inventory Locations"
+msgstr "Ubicaciones de inventario"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_stock_picking__is_consignment
+msgid "Is Consignment"
+msgstr "Es consignación"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_stock_location__is_consignment_location
+msgid "Is Consignment Location"
+msgstr "Es ubicación de consignación"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_stock_warehouse__is_consigned_warehouse
+msgid "Is Consignment Warehouse"
+msgstr "Es almacén de consignación"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_res_partner_config_consignment__location_id
+msgid "Location"
+msgstr "Ubicación"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields.selection,name:sale_consignment_gn_stock.selection__consigned_order_line__qty_delivered_method__manual
+msgid "Manual"
+msgstr "Manual"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_consigned_order_line__qty_delivered_method
+msgid "Method to update delivered qty"
+msgstr "Método para actualizar la cantidad entregada"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_consigned_order__movement_count
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_consigned_order_line__stock_move_count
+msgid "Movement Count"
+msgstr "Conteo de movimientos"
+
+#. module: sale_consignment_gn_stock
+#: model_terms:ir.ui.view,arch_db:sale_consignment_gn_stock.consigned_order_line_form_stock_inherit
+#: model_terms:ir.ui.view,arch_db:sale_consignment_gn_stock.consigned_order_line_list_stock_inherit
+msgid "Movements"
+msgstr "Movimientos"
+
+#. module: sale_consignment_gn_stock
+#. odoo-python
+#: code:addons/sale_consignment_gn_stock/models/consigned_order.py:0
+msgid "Order %s: No customer location found for partner '%s'."
+msgstr "Orden %s: No se encontró ubicación de cliente para el partner '%s'."
+
+#. module: sale_consignment_gn_stock
+#. odoo-python
+#: code:addons/sale_consignment_gn_stock/models/consigned_order.py:0
+msgid "Order %s: No outgoing picking type found for warehouse '%s'."
+msgstr "Orden %s: No se encontró tipo de picking de salida para el almacén '%s'."
+
+#. module: sale_consignment_gn_stock
+#. odoo-python
+#: code:addons/sale_consignment_gn_stock/models/consigned_order.py:0
+msgid ""
+"Order %s: No products to return. Please set the returned quantities on the "
+"order lines."
+msgstr "Orden %s: No hay productos para devolver. Por favor, establezca las cantidades devueltas en las líneas de la orden."
+
+#. module: sale_consignment_gn_stock
+#. odoo-python
+#: code:addons/sale_consignment_gn_stock/models/consigned_order.py:0
+msgid ""
+"Order %s: The partner '%s' does not have a consignment location configured."
+msgstr "Orden %s: El partner '%s' no tiene una ubicación de consignación configurada."
+
+#. module: sale_consignment_gn_stock
+#. odoo-python
+#: code:addons/sale_consignment_gn_stock/models/consigned_order.py:0
+msgid "Order %s: Unexpected error - %s"
+msgstr "Orden %s: Error inesperado - %s"
+
+#. module: sale_consignment_gn_stock
+#: model_terms:ir.ui.view,arch_db:sale_consignment_gn_stock.view_consigned_order_form_stock_inherit
+msgid "Pickings"
+msgstr "Pickings"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model,name:sale_consignment_gn_stock.model_procurement_group
+msgid "Procurement Group"
+msgstr "Grupo de abastecimiento"
+
+#. module: sale_consignment_gn_stock
+#. odoo-python
+#: code:addons/sale_consignment_gn_stock/models/consigned_order.py:0
+msgid "Return from %s"
+msgstr "Devolución de %s"
+
+#. module: sale_consignment_gn_stock
+#. odoo-python
+#: code:addons/sale_consignment_gn_stock/models/consigned_order.py:0
+msgid "Sale from %s"
+msgstr "Venta de %s"
+
+#. module: sale_consignment_gn_stock
+#: model_terms:ir.ui.view,arch_db:sale_consignment_gn_stock.res_config_settings_view_form_inherit_sale_consignment_stock
+msgid ""
+"Select the default warehouse for consignment operations. This is managed by "
+"the Consignment Stock module."
+msgstr "Seleccione el almacén por defecto para las operaciones de consignación. Esto es gestionado por el módulo de Stock en Consignación."
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_stock_picking__settlement_date
+msgid "Settlement Date"
+msgstr "Fecha de liquidación"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model,name:sale_consignment_gn_stock.model_stock_move
+msgid "Stock Move"
+msgstr "Movimiento de stock"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_consigned_order_line__stock_move_ids
+msgid "Stock Movements"
+msgstr "Movimientos de stock"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields.selection,name:sale_consignment_gn_stock.selection__consigned_order_line__qty_delivered_method__stock_move
+#: model_terms:ir.ui.view,arch_db:sale_consignment_gn_stock.consigned_order_line_form_stock_inherit
+msgid "Stock Moves"
+msgstr "Movimientos de stock"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model,name:sale_consignment_gn_stock.model_stock_rule
+msgid "Stock Rule"
+msgstr "Regla de inventario"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,help:sale_consignment_gn_stock.field_res_partner__consignment_location_for_company_ids
+#: model:ir.model.fields,help:sale_consignment_gn_stock.field_res_partner__consignment_location_id
+#: model:ir.model.fields,help:sale_consignment_gn_stock.field_res_users__consignment_location_for_company_ids
+#: model:ir.model.fields,help:sale_consignment_gn_stock.field_res_users__consignment_location_id
+msgid ""
+"Technical field for the dedicated internal consignment location for this "
+"partner. Managed by Sale Consignment Stock module."
+msgstr "Campo técnico para la ubicación de consignación interna dedicada para este partner. Gestionado por el módulo de Venta de Consignación de Stock."
+
+#. module: sale_consignment_gn_stock
+#: model_terms:ir.ui.view,arch_db:sale_consignment_gn_stock.exception_on_picking
+msgid "The following consignment order has been partially delivered:"
+msgstr "La siguiente orden de consignación ha sido entregada parcialmente:"
+
+#. module: sale_consignment_gn_stock
+#. odoo-python
+#: code:addons/sale_consignment_gn_stock/models/consigned_order.py:0
+msgid ""
+"The partner '%s' does not have a consignment location configured. Please "
+"ensure the partner is properly set up as a consignment customer."
+msgstr "El partner '%s' no tiene una ubicación de consignación configurada. Por favor, asegúrese de que el partner esté configurado correctamente como cliente de consignación."
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,help:sale_consignment_gn_stock.field_stock_location__consignment_partner_id
+msgid "The partner to whom this internal consignment location is dedicated."
+msgstr "El partner al que está dedicada esta ubicación de consignación interna."
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,help:sale_consignment_gn_stock.field_res_config_settings__consignment_warehouse_id
+msgid ""
+"This warehouse will be used as the default for new consignment partner "
+"locations. It's managed by the Consignment Stock module."
+msgstr "Este almacén se utilizará como predeterminado para las nuevas ubicaciones de partners de consignación. Es gestionado por el módulo de Stock en Consignación."
+
+#. module: sale_consignment_gn_stock
+#: model_terms:ir.ui.view,arch_db:sale_consignment_gn_stock.consigned_order_line_list_stock_inherit
+msgid "Tracking"
+msgstr "Seguimiento"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_consigned_order__tracking_count
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_consigned_order_line__tracking_count
+msgid "Tracking Count"
+msgstr "Conteo de seguimiento"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model,name:sale_consignment_gn_stock.model_stock_picking
+msgid "Transfer"
+msgstr "Traslado"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_consigned_order__picking_count
+msgid "Transfer Count"
+msgstr "Conteo de traslados"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_consigned_order__picking_ids
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_consigned_order_line__picking_ids
+#: model_terms:ir.ui.view,arch_db:sale_consignment_gn_stock.consigned_order_line_form_stock_inherit
+msgid "Transfers"
+msgstr "Traslados"
+
+#. module: sale_consignment_gn_stock
+#: model_terms:ir.ui.view,arch_db:sale_consignment_gn_stock.consigned_order_line_list_stock_inherit
+msgid "View Moves"
+msgstr "Ver Movimientos"
+
+#. module: sale_consignment_gn_stock
+#: model_terms:ir.ui.view,arch_db:sale_consignment_gn_stock.consigned_order_line_list_stock_inherit
+msgid "View Pickings"
+msgstr "Ver Pickings"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model,name:sale_consignment_gn_stock.model_stock_warehouse
+#: model:ir.model.fields,field_description:sale_consignment_gn_stock.field_consigned_order__warehouse_id
+msgid "Warehouse"
+msgstr "Almacén"
+
+#. module: sale_consignment_gn_stock
+#: model:ir.model.fields,help:sale_consignment_gn_stock.field_res_company__consignment_warehouse_id
+msgid "Warehouse used for consignment orders"
+msgstr "Almacén utilizado para órdenes de consignación"
+
+#. module: sale_consignment_gn_stock
+#: model_terms:ir.ui.view,arch_db:sale_consignment_gn_stock.exception_on_picking
+msgid "delivered"
+msgstr "entregado"

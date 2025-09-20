@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_inherit_sale_consignment_stock" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.sale.consignment.stock</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="sale_consignment_gn.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//block[@name='consignment_stock_setting_container']" position="inside">
+                <setting help="Select the default warehouse for consignment operations. This is managed by the Consignment Stock module.">
+                    <field name="consignment_warehouse_id"/>
+                </setting>
+
+                <setting help="If enabled, the client picking will be automatically confirmed when the consignment is confirmed.">
+                    <field name="consigned_auto_confirm_client_picking"/>
+                </setting>
+            </xpath>
+        </field>
+    </record>
+</odoo> 
